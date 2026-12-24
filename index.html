@@ -93,12 +93,12 @@ nav.solid{background:rgba(236,238,234,.92); backdrop-filter:blur(8px); box-shado
 .countdown{display:flex; gap:16px; align-items:baseline; font-size:13px; color:var(--ink2);}
 .countdown b{font-weight:800; font-stretch:75%; font-variation-settings:"wdth" 75; font-size:26px; color:var(--ink); font-variant-numeric:tabular-nums; margin-right:3px;}
 .hero-photo{position:relative; overflow:hidden; background:var(--ink);}
-.hero-photo img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 60%; animation:kb 24s ease-out forwards;}
-@keyframes kb{from{transform:scale(1.14);} to{transform:scale(1.0);}}
+.hero-photo img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 54%; animation:kb 24s ease-out forwards;}
+@keyframes kb{from{transform:scale(1.06);} to{transform:scale(1.0);}}
 .hero-photo figcaption{position:absolute; left:20px; bottom:20px; color:#fff; font-size:13px; background:rgba(26,28,30,.55); backdrop-filter:blur(6px); padding:6px 10px; border-radius:3px;}
 @media(max-width:900px){
   .hero{grid-template-columns:1fr; min-height:auto;}
-  .hero-photo{order:-1; height:64svh; min-height:420px;}
+  .hero-photo{order:-1; height:64svh; min-height:max(420px, min(100vw, 900px));}
   .hero-text{padding:34px 20px 56px;}
   .hero h1{font-size:clamp(56px,17vw,96px);}
   .hero-facts{grid-template-columns:repeat(3,auto); gap:6px 24px;}
@@ -423,8 +423,7 @@ html.t-gr .convoi p{color:#B5B8BB;}
     </div>
   </div>
   <figure class="hero-photo" style="margin:0;">
-    <img src="hero.jpg" alt="Audi RS4 noire sur les pavés de la Tremola, col du Gothard">
-    <figcaption>La Tremola, col du Gothard</figcaption>
+    <img src="hero-porsche.jpg" alt="Porsche 911 bleue sur une route de montagne">
   </figure>
 </header>
 
@@ -438,7 +437,7 @@ html.t-gr .convoi p{color:#B5B8BB;}
         <p>Driving Stories Club est né d'une idée simple : réunir ceux qui aiment autant conduire que découvrir, partager et prendre le temps de vivre chaque étape.</p>
         <p>Pour cette première édition, cap sur le cœur des Alpes : des cols mythiques, des paysages spectaculaires et un petit convoi de passionnés, avec une seule envie, profiter de chaque virage.</p>
       </div>
-      <div class="frame rv"><img src="intro.jpg" alt="Audi RS4 noire dans un lacet de la Tremola" loading="lazy"></div>
+      <div class="frame rv"><img src="intro-porsches.jpg" alt="Deux Porsche au bord d'une route de montagne" loading="lazy"></div>
     </div>
     <div class="numbers rv" id="numbers">
       <div><b data-to="4">0</b><span>jours de route</span></div>
@@ -569,32 +568,33 @@ html.t-gr .convoi p{color:#B5B8BB;}
     <div class="gal-nav"><button id="galPrev" aria-label="Photo précédente">‹</button><button id="galNext" aria-label="Photo suivante">›</button></div>
   </div>
   <div class="gal" id="gal">
-    <figure><img src="p-01.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-02.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-03.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-04.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-05.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-06.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-07.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-08.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-09.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-10.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-11.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-12.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-13.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-14.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-15.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-16.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-17.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-18.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
     <figure><img src="p-19.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-20.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-21.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-22.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-23.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-13.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-11.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
     <figure><img src="p-24.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
-    <figure><img src="p-25.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-04.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-17.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-02.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-07.jpg" alt="Sur les routes des Alpes" loading="lazy" style="object-position:24% 50%"></figure>
+    <figure><img src="p-10.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-20.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-08.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-22.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-03.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
     <figure><img src="p-26.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-06.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-15.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-14.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-18.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-21.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-25.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-01.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-05.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-16.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-12.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-23.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-27.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
+    <figure><img src="p-28.jpg" alt="Sur les routes des Alpes" loading="lazy"></figure>
   </div>
   <div class="wrap"><div class="gal-bar"><i id="galBar"></i></div></div>
 </section>
